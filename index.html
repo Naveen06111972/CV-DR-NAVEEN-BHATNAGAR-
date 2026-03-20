@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dr. Naveen Bhatnagar – CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --primary: #1a3c5e;
+    --accent: #2e7d9f;
+    --light-accent: #e8f4f8;
+    --text: #2c2c2c;
+    --muted: #666;
+    --border: #d0dde8;
+    --bg: #f9fbfd;
+    --white: #ffffff;
+    --tag-bg: #eaf3f8;
+    --shadow: 0 2px 12px rgba(26,60,94,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); font-size: 15px; line-height: 1.7; }
+  nav { background: var(--primary); position: sticky; top: 0; z-index: 100; padding: 0 2rem; }
+  nav ul { display: flex; gap: 0; list-style: none; overflow-x: auto; }
+  nav ul li a { display: block; padding: .75rem 1rem; color: #cde; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; text-decoration: none; white-space: nowrap; transition: background .2s; }
+  nav ul li a:hover { background: var(--accent); color: #fff; }
+  .hero { background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); color: #fff; text-align: center; padding: 4rem 2rem 3rem; }
+  .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .5rem; }
+  .hero .subtitle { font-size: .95rem; color: #b8d8e8; margin-bottom: 1.2rem; }
+  .hero .tagline { font-size: .88rem; color: #c5dde8; max-width: 700px; margin: 0 auto 1.8rem; }
+  .hero-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; font-size: .84rem; }
+  .hero-meta a, .hero-meta span { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); border-radius: 20px; padding: .3rem .85rem; color: #e8f4fb; text-decoration: none; }
+  .hero-meta a:hover { background: rgba(255,255,255,.25); }
+  .stats { display: flex; justify-content: center; gap: 2rem; margin-top: 2rem; }
+  .stat { text-align: center; }
+  .stat .num { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 700; }
+  .stat .lbl { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #a0c8db; }
+  .wrapper { max-width: 1100px; margin: 0 auto; padding: 2.5rem 1.5rem; display: grid; grid-template-columns: 1fr 320px; gap: 2rem; }
+  @media(max-width:768px){ .wrapper { grid-template-columns: 1fr; } }
+  section { background: var(--white); border-radius: 10px; padding: 2rem; box-shadow: var(--shadow); margin-bottom: 1.8rem; }
+  section h2 { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--primary); border-bottom: 2px solid var(--border); padding-bottom: .6rem; margin-bottom: 1.4rem; }
+  .exp-card { border-left: 3px solid var(--accent); padding-left: 1.2rem; margin-bottom: 2rem; }
+  .exp-card:last-child { margin-bottom: 0; }
+  .exp-card h3 { font-size: 1rem; font-weight: 600; color: var(--primary); }
+  .exp-card .org { font-size: .92rem; color: var(--accent); font-weight: 500; margin: .15rem 0; }
+  .exp-card .meta { font-size: .8rem; color: var(--muted); margin-bottom: .7rem; }
+  .exp-card ul { padding-left: 1.1rem; }
+  .exp-card ul li { font-size: .88rem; color: #444; margin-bottom: .35rem; }
+  .sidebar section { margin-bottom: 1.4rem; }
+  .tag-cloud { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .tag { background: var(--tag-bg); color: var(--accent); border-radius: 4px; padding: .25rem .6rem; font-size: .78rem; font-weight: 500; }
+  .cert-item { display: flex; align-items: center; gap: .7rem; margin-bottom: .65rem; font-size: .85rem; }
+  .cert-icon { width: 32px; height: 32px; background: var(--accent); color: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .7rem; flex-shrink: 0; }
+  .cert-item .cert-name { font-weight: 500; color: var(--text); }
+  .cert-item .cert-org { font-size: .75rem; color: var(--muted); }
+  .assoc-list { list-style: none; }
+  .assoc-list li { font-size: .85rem; padding: .3rem 0; border-bottom: 1px dashed var(--border); color: var(--text); }
+  .highlight-item { display: flex; gap: .8rem; margin-bottom: .9rem; }
+  .hl-icon { font-size: 1.2rem; margin-top: .1rem; }
+  .hl-title { font-size: .85rem; font-weight: 600; color: var(--primary); }
+  .hl-desc { font-size: .8rem; color: var(--muted); }
+  .personal-table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+  .personal-table td { padding: .4rem .2rem; border-bottom: 1px solid var(--border); }
+  .personal-table td:first-child { color: var(--muted); width: 40%; }
+  .contact-links { list-style: none; }
+  .contact-links li { display: flex; align-items: center; gap: .7rem; padding: .4rem 0; font-size: .85rem; border-bottom: 1px solid var(--border); }
+  .contact-links li:last-child { border-bottom: none; }
+  .contact-links a { color: var(--accent); text-decoration: none; }
+  .contact-links a:hover { text-decoration: underline; }
+  .edu-item { display: flex; gap: 1rem; margin-bottom: 1.1rem; }
+  .edu-badge { background: var(--primary); color: #fff; border-radius: 6px; padding: .3rem .55rem; font-size: .72rem; font-weight: 600; height: fit-content; white-space: nowrap; }
+  .edu-title { font-size: .9rem; font-weight: 600; }
+  .edu-uni { font-size: .82rem; color: var(--muted); }
+  .pub-item { margin-bottom: 1.1rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--border); }
+  .pub-item:last-child { border-bottom: none; margin-bottom: 0; }
+  .pub-title { font-size: .88rem; font-weight: 600; color: var(--primary); }
+  .pub-meta { font-size: .8rem; color: var(--muted); margin-top: .2rem; }
+  .conf-item { display: flex; gap: .9rem; margin-bottom: .85rem; }
+  .conf-year { background: var(--light-accent); color: var(--accent); border-radius: 4px; padding: .2rem .5rem; font-size: .78rem; font-weight: 600; height: fit-content; white-space: nowrap; }
+  .conf-name { font-size: .86rem; font-weight: 500; }
+  .conf-loc { font-size: .78rem; color: var(--muted); }
+  .lecture-item { display: flex; gap: .8rem; margin-bottom: .9rem; padding-bottom: .9rem; border-bottom: 1px solid var(--border); }
+  .lecture-item:last-child { border-bottom: none; }
+  .lecture-icon { font-size: 1.4rem; }
+  .lecture-title { font-size: .88rem; font-weight: 600; }
+  .lecture-org { font-size: .8rem; color: var(--muted); }
+  .project-card { background: var(--light-accent); border-radius: 8px; padding: 1rem 1.1rem; margin-bottom: 1rem; }
+  .project-card:last-child { margin-bottom: 0; }
+  .project-tag { font-size: .72rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+  .project-name { font-size: .95rem; font-weight: 600; color: var(--primary); margin: .2rem 0 .3rem; }
+  .project-desc { font-size: .82rem; color: #555; margin-bottom: .5rem; }
+  .project-card a { font-size: .8rem; color: var(--accent); text-decoration: none; font-weight: 500; }
+  .project-card a:hover { text-decoration: underline; }
+  footer { text-align: center; padding: 1.5rem; font-size: .8rem; color: var(--muted); background: var(--white); border-top: 1px solid var(--border); }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#about">Summary</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#conferences">Conferences</a></li>
+    <li><a href="#lectures">Guest Lectures</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <p style="font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#90c0d8;margin-bottom:.6rem;">Academic &amp; Industry Leader &nbsp;&middot;&nbsp; 25+ Years</p>
+  <h1>Dr. Naveen Bhatnagar</h1>
+  <p class="subtitle">Professor &nbsp;&middot;&nbsp; Researcher &nbsp;&middot;&nbsp; AI/ML Expert</p>
+  <p class="tagline">Ex-Associate Dean &amp; Ex-Associate Director, Chandigarh University &nbsp;&middot;&nbsp; Ex-Director NIMT &nbsp;&middot;&nbsp; Specialist in AI/ML Curriculum, Campus Placement &amp; Institutional Building. Associated with AIMA, SPJIMR &amp; NIRA Bangalore.</p>
+  <div class="hero-meta">
+    <span>&#128205; Noida, UP, India</span>
+    <a href="mailto:nims4cat@gmail.com">&#9993; nims4cat@gmail.com</a>
+    <a href="tel:+917011330521">&#128222; 70113-30521</a>
+    <a href="https://www.linkedin.com/in/dr-naveen-bhatnagar-8a9bb688" target="_blank">&#128101; LinkedIn</a>
+    <a href="https://naveen06111972.github.io" target="_blank">&#128187; GitHub</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="num">25+</div><div class="lbl">Years Exp.</div></div>
+    <div class="stat"><div class="num">6</div><div class="lbl">Projects</div></div>
+    <div class="stat"><div class="num">3</div><div class="lbl">Publications</div></div>
+  </div>
+</div>
+
+<div class="wrapper">
+<main>
+
+<section id="about">
+  <h2>Professional Summary</h2>
+  <p>Prof. (Dr.) Naveen Bhatnagar is a distinguished academician with over <strong>25 years</strong> of experience in Industry &amp; Education. He has worked as Associate Dean SOET, Associate Director DCPD at Chandigarh University, and Director/Manager across various Universities, Colleges and Corporate organisations. Associated with <strong>AIMA</strong> as Expert/Observer/SME, <strong>SPJIMR</strong> as Expert Panel member since May 2023, and <strong>NIRA</strong> (No Droit Indian Robotics Assistant, Bangalore) as expert panel member.</p>
+  <br/>
+  <p>Presently associated with <strong>Torah Learning Solutions</strong> as Senior Manager Training, imparting Trainings/Placement in Galgotia University, Greater Noida since September 2025. Core expertise spans AI/ML/Deep Learning, Business Analytics, Campus Recruitment Training, Curriculum Development, and Institutional Building.</p>
+</section>
+
+<section id="experience">
+  <h2>Work Experience</h2>
+
+  <div class="exp-card">
+    <h3>Senior Manager &ndash; Training Development</h3>
+    <div class="org">TORAH&reg; Learning Solutions</div>
+    <div class="meta">&#128197; Sep 2025 &ndash; Present &nbsp;|&nbsp; &#128205; Galgotia University, Greater Noida</div>
+  </div>
+
+  <div class="exp-card">
+    <h3>Professor cum Associate Dean &ndash; SOET</h3>
+    <div class="org">C.T. University</div>
+    <div class="meta">&#128197; Jan 2025 &ndash; Mar 2025</div>
+    <ul>
+      <li>Led curriculum development, review, and modernisation initiatives across departments.</li>
+      <li>Oversaw admissions processes, scholarship programmes, and placement activities.</li>
+      <li>Encouraged student participation in research, competitions, and extracurricular activities.</li>
+      <li>Monitored academic performance, faculty effectiveness, and student outcomes.</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <h3>Director</h3>
+    <div class="org">NIMT (National Institute of Management &amp; Technology)</div>
+    <div class="meta">&#128197; May 2023 &ndash; Jul 2023 &nbsp;|&nbsp; &#128205; Greater Noida</div>
+    <ul>
+      <li>Developed and implemented the institution's strategic vision, academic goals, and long-term development plans.</li>
+      <li>Oversaw day-to-day administrative operations ensuring smooth functioning of all departments.</li>
+      <li>Chaired academic council meetings, governing body sessions, and policy review committees.</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <h3>Associate Director &ndash; DCPD</h3>
+    <div class="org">Chandigarh University</div>
+    <div class="meta">&#128197; Mar 2022 &ndash; Mar 2023 &nbsp;|&nbsp; &#128205; Gharuan, Mohali</div>
+    <ul>
+      <li>Launched multi-tiered Campus-to-Corporate (C2C) training programme bridging skill gaps via soft skills, technical certifications and mock interviews.</li>
+      <li>Designed centralised Placement Data Dashboard, reducing student-response turnaround by <strong>80%</strong> with real-time ROI analytics.</li>
+      <li>Conceptualised Finishing School module leading to <strong>25% improvement</strong> in first-attempt interview conversion rates.</li>
+      <li>Established "ACCESS @CU Alumni Chapter"; key member for NAAC audit.</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <h3>Assistant Professor &ndash; Placement &amp; Training</h3>
+    <div class="org">Sharda University</div>
+    <div class="meta">&#128197; Feb 2018 &ndash; Feb 2022 &nbsp;|&nbsp; &#128205; Greater Noida</div>
+    <ul>
+      <li>Organised and Mentored Smart India Hackathon 2019; Event Head of School of Engineering &amp; Technology.</li>
+      <li>Conducted LMS (Peoplesoft) training, managed timetable via ASC Software and content creation.</li>
+      <li>Teaching &amp; Academic Coordinator for ISO certifications in Quality Assurance.</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <h3>Faculty / Lecturer (CS)</h3>
+    <div class="org">NIMS</div>
+    <div class="meta">&#128197; May 2012 &ndash; Sep 2013 &amp; Feb 2017 &ndash; Jan 2018</div>
+  </div>
+
+  <div class="exp-card">
+    <h3>Assistant Professor (Management)</h3>
+    <div class="org">Amity University</div>
+    <div class="meta">&#128197; Oct 2013 &ndash; Jan 2017 &nbsp;|&nbsp; &#128205; Noida</div>
+    <ul>
+      <li>Teaching and Curriculum Designing for Management programmes.</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <h3>Assistant Professor (Management)</h3>
+    <div class="org">IMR</div>
+    <div class="meta">&#128197; Apr 2008 &ndash; Jun 2010 &nbsp;|&nbsp; &#128205; Ghaziabad, UP</div>
+  </div>
+
+  <div class="exp-card">
+    <h3>Manager</h3>
+    <div class="org">Gupta International, Panipat</div>
+    <div class="meta">&#128197; Apr 1997 &ndash; May 2000</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="project-card"><div class="project-tag">Analytics</div><div class="project-name">Placement Analytics Dashboard</div><div class="project-desc">Comprehensive dashboard tracking placement data, internship stats and certifications with real-time ROI analytics.</div><a href="https://naveen06111972.github.io/PLA-INT-CER/" target="_blank">&#128279; View Live</a></div>
+  <div class="project-card"><div class="project-tag">Sales</div><div class="project-name">Sales Dashboard</div><div class="project-desc">Interactive sales analytics dashboard visualising key business metrics, trends and performance indicators.</div><a href="https://naveen06111972.github.io/SALES-DASHBOARD/" target="_blank">&#128279; View Live</a></div>
+  <div class="project-card"><div class="project-tag">Machine Learning</div><div class="project-name">ML Model &ndash; Linear Regression</div><div class="project-desc">Machine Learning model using Linear Regression to demonstrate predictive analytics and model training.</div><a href="https://naveen06111972.github.io/MACHINE-LEARNING-LINEARREGRESSION-MODEL/" target="_blank">&#128279; View Live</a></div>
+  <div class="project-card"><div class="project-tag">FinTech / ML</div><div class="project-name">Credit Risk Scoring Model</div><div class="project-desc">Predicts likelihood of loan default using ML techniques for financial decision support.</div><a href="https://naveen06111972.github.io/PREDICTING-CREDIT-RISK/" target="_blank">&#128279; View Live</a></div>
+  <div class="project-card"><div class="project-tag">Generative AI</div><div class="project-name">GenAI Content Strategy Dashboard</div><div class="project-desc">Uses GPT-4 / Midjourney to create localised marketing campaigns and measures Human vs. AI engagement.</div><a href="https://naveen06111972.github.io/AI-VS-HUMAN-CONTENT-STARATEGY-DASHBOARD-/" target="_blank">&#128279; View Live</a></div>
+  <div class="project-card"><div class="project-tag">Web App</div><div class="project-name">Calculator App</div><div class="project-desc">Clean, functional calculator web app demonstrating front-end development and interactive UI skills.</div><a href="https://naveen06111972.github.io/CALCULATOR/" target="_blank">&#128279; View Live</a></div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu-item"><div class="edu-badge">Ph.D</div><div><div class="edu-title">Computer Science Engineering</div><div class="edu-uni">CMJ University, Shillong &nbsp;&middot;&nbsp; 2012</div></div></div>
+  <div class="edu-item"><div class="edu-badge">M.Phil</div><div><div class="edu-title">Computer Science</div><div class="edu-uni">VMU, Tamil Nadu &nbsp;&middot;&nbsp; 2009</div></div></div>
+  <div class="edu-item"><div class="edu-badge">M.Sc</div><div><div class="edu-title">Computer Science</div><div class="edu-uni">GJU Hisar &nbsp;&middot;&nbsp; 2002</div></div></div>
+  <div class="edu-item"><div class="edu-badge">M.Sc</div><div><div class="edu-title">Mathematics</div><div class="edu-uni">Kurukshetra University &nbsp;&middot;&nbsp; 1999</div></div></div>
+  <div class="edu-item"><div class="edu-badge">MBA</div><div><div class="edu-title">Human Resource Management</div><div class="edu-uni">IGNOU &nbsp;&middot;&nbsp; 2002</div></div></div>
+  <div class="edu-item"><div class="edu-badge">B.Ed</div><div><div class="edu-title">Education</div><div class="edu-uni">TDL Memorial College, KUK &nbsp;&middot;&nbsp; 2004</div></div></div>
+  <div class="edu-item"><div class="edu-badge">B.Sc</div><div><div class="edu-title">Science</div><div class="edu-uni">Kurukshetra University &nbsp;&middot;&nbsp; 1993</div></div></div>
+  <div class="edu-item"><div class="edu-badge">Cert.</div><div><div class="edu-title">Data Analytics (11-Month Programme)</div><div class="edu-uni">Sharda University</div></div></div>
+  <div class="edu-item"><div class="edu-badge">Cert.</div><div><div class="edu-title">AI/ML (1-Year Programme)</div><div class="edu-uni">DUCAT</div></div></div>
+</section>
+
+<section id="publications">
+  <h2>Research &amp; Publications</h2>
+  <div class="pub-item"><div class="pub-title">Summary of Mobile Ad Hoc Networking Technology and Current Internet Engineering Task Force Standardization Efforts</div><div class="pub-meta">Naveen Bhatnagar, DK Pandey &amp; Neeru Gupta &nbsp;&middot;&nbsp; <em>VSRD-IJCSIT</em> Vol. 2(6), 2012, pp. 534&ndash;547</div></div>
+  <div class="pub-item"><div class="pub-title">Book Chapter: Mathematics and Computer Science &ndash; Research Updates</div><div class="pub-meta">Selected as book chapter &nbsp;&middot;&nbsp; <em>BP International</em></div></div>
+  <div class="pub-item"><div class="pub-title">Deployed Memory Management Through Object Oriented Approach</div><div class="pub-meta">Naveen Bhatnagar, DK Pandey &amp; Amit Kumar Shrivastava</div></div>
+</section>
+
+<section id="conferences">
+  <h2>Conferences &amp; FDPs</h2>
+  <div class="conf-item"><div class="conf-year">2023</div><div><div class="conf-name">Industry 4.1 India Conference (I4IC)</div><div class="conf-loc">New Delhi</div></div></div>
+  <div class="conf-item"><div class="conf-year">2022</div><div><div class="conf-name">Industry 4.0 India Conference (I4IC)</div><div class="conf-loc">New Delhi</div></div></div>
+  <div class="conf-item"><div class="conf-year">2021</div><div><div class="conf-name">IEEE ICCCIS (Co-Sponsored by IEEE)</div><div class="conf-loc">Two-day conference on Internet of Things, Feb 19&ndash;20, 2021</div></div></div>
+  <div class="conf-item"><div class="conf-year">2019</div><div><div class="conf-name">IEEE ICCCIS</div><div class="conf-loc">Workshop on Internet of Things, Oct 19, 2019</div></div></div>
+  <div class="conf-item"><div class="conf-year">FDP</div><div><div class="conf-name">International FDP &mdash; Recent Trends in CS &amp; IT</div><div class="conf-loc">One-week programme with IAPFE Delaware USA, Indo-UK Confederation of Science &amp; Technology London UK</div></div></div>
+  <div class="conf-item"><div class="conf-year">FDP</div><div><div class="conf-name">Five-Day FDP &mdash; Research &amp; Innovation: Filing Patent, IPR &amp; Copyrights</div><div class="conf-loc">Sharda University</div></div></div>
+  <div class="conf-item"><div class="conf-year">FDP</div><div><div class="conf-name">Five-Day FDP &mdash; Design Thinking for Creativity &amp; Innovation</div><div class="conf-loc">Sharda University</div></div></div>
+  <div class="conf-item"><div class="conf-year">WS</div><div><div class="conf-name">ERP Conference conducted by Microsoft</div></div></div>
+</section>
+
+<section id="lectures">
+  <h2>Guest Lectures</h2>
+  <div class="lecture-item"><div class="lecture-icon">&#127891;</div><div><div class="lecture-title">MAT/ATMA Preparatory Online Session for Working Executives</div><div class="lecture-org">S.P. Jain Institute of Management &amp; Research (SPJIMR)</div></div></div>
+  <div class="lecture-item"><div class="lecture-icon">&#127891;</div><div><div class="lecture-title">Chief Guest &mdash; Opportunities in Govt. &amp; Private Sectors</div><div class="lecture-org">SSIMT Dinanagar, Affiliated to PTU Jalandhar</div></div></div>
+  <div class="lecture-item"><div class="lecture-icon">&#127891;</div><div><div class="lecture-title">Chief Guest &mdash; Career Options After Graduation</div><div class="lecture-org">Govt. College Panipat, Affiliated to Kurukshetra University</div></div></div>
+  <div class="lecture-item"><div class="lecture-icon">&#127891;</div><div><div class="lecture-title">Guest Lecture &mdash; Emerging Opportunities in Govt. Sector</div><div class="lecture-org">Mata Sahib Kaur Khalsa College, Gurdaspur</div></div></div>
+</section>
+
+</main>
+
+<aside class="sidebar">
+
+<section id="skills">
+  <h2>Top Skills</h2>
+  <div class="tag-cloud">
+    <span class="tag">Artificial Intelligence</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span><span class="tag">Python</span><span class="tag">Business Analytics</span><span class="tag">Computer Science</span><span class="tag">Curriculum Development</span><span class="tag">Training &amp; Placement</span><span class="tag">Soft Skills Training</span><span class="tag">Career Strategy Advice</span><span class="tag">MOOCs Integration</span><span class="tag">Online Examination</span><span class="tag">Robotics</span><span class="tag">LMS / Blackboard</span>
+  </div>
+  <br/>
+  <h2 style="font-family:'Playfair Display',serif;font-size:1rem;color:var(--primary);border-bottom:2px solid var(--border);padding-bottom:.4rem;margin-bottom:.8rem;">Research Interests</h2>
+  <div class="tag-cloud">
+    <span class="tag">AI / ML</span><span class="tag">Deep Learning</span><span class="tag">Business Analytics</span><span class="tag">Robotics</span><span class="tag">Generative AI</span><span class="tag">Agentic AI</span>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <div class="cert-item"><div class="cert-icon">GenAI</div><div><div class="cert-name">Generative AI Mastermind</div><div class="cert-org">Outskill</div></div></div>
+  <div class="cert-item"><div class="cert-icon">AG</div><div><div class="cert-name">Agentic AI</div><div class="cert-org">agentacademy.ai</div></div></div>
+  <div class="cert-item"><div class="cert-icon">GPT</div><div><div class="cert-name">AI Tools &amp; ChatGPT</div><div class="cert-org">be10X</div></div></div>
+  <div class="cert-item"><div class="cert-icon">AI</div><div><div class="cert-name">1-Year AI/ML Certificate</div><div class="cert-org">DUCAT</div></div></div>
+  <div class="cert-item"><div class="cert-icon">DA</div><div><div class="cert-name">Data Analytics (11 months)</div><div class="cert-org">Sharda University</div></div></div>
+</section>
+
+<section>
+  <h2>Associations</h2>
+  <ul class="assoc-list">
+    <li>AIMA</li><li>SPJIMR</li><li>NIRA Bangalore</li><li>Industry-Academic Liaison</li><li>Corporate Relations</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Key Highlights</h2>
+  <div class="highlight-item"><div class="hl-icon">&#127919;</div><div><div class="hl-title">Training &amp; Placement</div><div class="hl-desc">CRT online &amp; offline; 80% faster turnaround</div></div></div>
+  <div class="highlight-item"><div class="hl-icon">&#129302;</div><div><div class="hl-title">AI/ML Expertise</div><div class="hl-desc">6 live GitHub projects in AI, ML &amp; Analytics</div></div></div>
+  <div class="highlight-item"><div class="hl-icon">&#127963;&#65039;</div><div><div class="hl-title">Proven Leadership</div><div class="hl-desc">Dean, Director &amp; Associate Director roles</div></div></div>
+  <div class="highlight-item"><div class="hl-icon">&#128196;</div><div><div class="hl-title">Research &amp; Publication</div><div class="hl-desc">3 publications incl. IEEE conference &amp; book chapter</div></div></div>
+</section>
+
+<section>
+  <h2>Personal Details</h2>
+  <table class="personal-table">
+    <tr><td>DOB</td><td>06 Nov 1972</td></tr>
+    <tr><td>Nationality</td><td>Indian</td></tr>
+    <tr><td>Location</td><td>Greater Noida, UP</td></tr>
+  </table>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <ul class="contact-links">
+    <li>&#9993; <a href="mailto:nims4cat@gmail.com">nims4cat@gmail.com</a></li>
+    <li>&#128222; <a href="tel:+917011330521">70113-30521</a></li>
+    <li>&#128205; Noida, Uttar Pradesh, India</li>
+    <li>&#128279; <a href="https://www.linkedin.com/in/dr-naveen-bhatnagar-8a9bb688" target="_blank">LinkedIn Profile</a></li>
+    <li>&#128187; <a href="https://naveen06111972.github.io" target="_blank">GitHub Projects</a></li>
+  </ul>
+</section>
+
+</aside>
+</div>
+
+<footer>
+  &copy; 2025 Dr. Naveen Bhatnagar &nbsp;&middot;&nbsp;
+  <a href="mailto:nims4cat@gmail.com">nims4cat@gmail.com</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/dr-naveen-bhatnagar-8a9bb688" target="_blank">LinkedIn</a> &nbsp;&middot;&nbsp;
+  <a href="https://naveen06111972.github.io" target="_blank">GitHub</a>
+</footer>
+</body>
+</html>
